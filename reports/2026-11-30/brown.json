@@ -1,0 +1,107 @@
+{
+ "agent": "brown",
+ "date": "2026-11-30",
+ "time": "07:44",
+ "summary": "美股黑五半日市強彈，費半大漲4.69%、台積電ADR漲3.21%至353.34美元，有利今日台股電子權值；觀察：10年期美債殖利率升至4.94%、FedWatch顯示12月升息1碼機率約99%，資金面壓力仍在，今日留意中國11月官方PMI。",
+ "cols": [
+  "國際指標",
+  "收盤",
+  "漲跌"
+ ],
+ "kpis": [
+  {
+   "label": "道瓊（11/27）",
+   "value": "50,774.94",
+   "chg": "+591.99（+1.18%）",
+   "dir": "up"
+  },
+  {
+   "label": "S&P 500（11/27）",
+   "value": "7,297.49",
+   "chg": "+114.71（+1.60%）",
+   "dir": "up"
+  },
+  {
+   "label": "那斯達克（11/27）",
+   "value": "24,129.50",
+   "chg": "+543.70（+2.31%）",
+   "dir": "up"
+  },
+  {
+   "label": "費城半導體指數（11/27）",
+   "value": "9,186.71",
+   "chg": "+411.84（+4.69%）",
+   "dir": "up"
+  },
+  {
+   "label": "台積電 ADR（11/27）",
+   "value": "353.34",
+   "chg": "+11.00（+3.21%）",
+   "dir": "up"
+  },
+  {
+   "label": "美國10年期公債殖利率（11/27）",
+   "value": "4.94%",
+   "chg": "較11/25的4.85%上升",
+   "dir": "up"
+  },
+  {
+   "label": "美元指數（11/27盤中）",
+   "value": "104.00",
+   "chg": "+0.22%",
+   "dir": "up"
+  },
+  {
+   "label": "新台幣（11/27收盤）",
+   "value": "32.935",
+   "chg": "升1.2分",
+   "dir": "up"
+  }
+ ],
+ "days": {
+  "prev": [
+   "11/27美股感恩節翌日半日市，四大指數齊漲，S&P 500單週大漲5.6%，為2025年4月以來最佳一週",
+   "科技股領漲：Amazon漲約4%、Broadcom漲3.8%、美光漲7.6%；Anthropic上市後第2週漲約11%至91.88美元",
+   "布蘭特原油跌0.9%至90.84美元；黃金收3,668.50美元、漲2.91%",
+   "台股11/27漲156.27點收39,308.08點；新台幣收32.935元、成交19.88億美元",
+   "週末報導：黃仁勳重掌輝達後，本週預料出席國會聽證，議題涉晶片轉運與國安風險",
+   "Fed目標區間3.75%–4.00%，CME FedWatch顯示12/8–9 FOMC升息1碼機率約99%"
+  ],
+  "today": [
+   "中國11月官方製造業PMI（路透調查中位數49.4，前值49.3）",
+   "美股11月最後一個交易日，本週聚焦12/4非農就業（預估增9萬人、失業率4.1%）",
+   "黃仁勳國會聽證預計本週舉行（確切日期未公布）"
+  ],
+  "next": [
+   "週二12/1 中國RatingDog 11月製造業PMI（預估51.5，前值52）",
+   "週二12/1 23:00 美國11月ISM製造業指數（預估54.8，前值55.5）",
+   "週二12/1 23:00 美國10月JOLTS職缺（預估750萬，前值752萬）"
+  ]
+ },
+ "sources": [
+  {
+   "t": "BNN Bloomberg（AP）｜Stocks jump to close out an erratic week",
+   "u": "https://www.bnnbloomberg.ca/markets/2026/11/27/stocks-jump-to-close-out-an-erratic-week-that-was-also-wall-streets-best-in-more-than-a-year/"
+  },
+  {
+   "t": "自由財經｜美股收盤》科技股回神！道瓊漲591點 台積電ADR升逾3％",
+   "u": "https://ec.ltn.com.tw/article/breakingnews/5655972"
+  },
+  {
+   "t": "中央社｜新台幣升1.2分 收32.935元",
+   "u": "https://www.cna.com.tw/news/afe/202611270144.aspx"
+  },
+  {
+   "t": "FXStreet｜黃金不顧美元和美國國債收益率飆升",
+   "u": "https://www.fxstreet.hk/news/huang-jin-wu-shi-mei-yuan-he-mei-guo-guo-zhai-shou-yi-lu-biao-sheng-duo-tou-miao-zhun-3-700mei-yuan-202611271821"
+  },
+  {
+   "t": "IndexBox（Reuters poll）｜China Manufacturing PMI Expected at 49.4 in November",
+   "u": "https://www.indexbox.io/blog/china-factory-activity-seen-contracting-for-second-straight-month/"
+  },
+  {
+   "t": "Rio Times｜Key Market Events: Week of Nov 30 to Dec 4, 2026",
+   "u": "https://www.riotimesonline.com/key-market-events-for-the-week-of-november-30-december-4-2026/"
+  }
+ ]
+}
