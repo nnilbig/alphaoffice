@@ -1,0 +1,47 @@
+{
+ "agent": "brown",
+ "date": "2026-12-02",
+ "time": "07:48",
+ "summary": "AI晶片股強彈，費半大漲4.71%、台積電ADR漲3.54%至378.32美元，台指期夜盤勁揚743點；觀察：美國10年期殖利率跳升約12個基點重回5%以上（5.052%），ISM與JOLTS皆偏強，市場幾乎完全反映聯準會12/8–9升息，利率壓力仍是追價隱憂。",
+ "cols": ["國際指標", "收盤", "漲跌"],
+ "kpis": [
+  {"label": "道瓊（12/1）", "value": "50,935.33", "chg": "+111.60（+0.22%）", "dir": "up"},
+  {"label": "S&P 500（12/1）", "value": "7,404.20", "chg": "+59.47（+0.81%）", "dir": "up"},
+  {"label": "那斯達克（12/1）", "value": "24,800.05", "chg": "+320.84（+1.31%）", "dir": "up"},
+  {"label": "費城半導體指數（12/1）", "value": "9,883.19", "chg": "+444.48（+4.71%）", "dir": "up"},
+  {"label": "台積電 ADR（12/1）", "value": "378.32", "chg": "+12.95（+3.54%）", "dir": "up"},
+  {"label": "美國10年期公債殖利率（12/1）", "value": "5.052%", "chg": "約+12個基點", "dir": "up"},
+  {"label": "新台幣（12/1收盤）", "value": "32.943", "chg": "升0.3分", "dir": "up"},
+  {"label": "台指期夜盤（12/1）", "value": "42,279", "chg": "+743（+1.79%）", "dir": "up"}
+ ],
+ "days": {
+  "prev": [
+   "美股12/1三大指數收紅，S&P 500連三漲；工業、資訊科技類股領漲",
+   "晶片股全面反彈：超微漲8.4%、美光漲5.96%、博通漲5.41%、輝達漲約2.7%",
+   "台股ADR：日月光漲6.19%、聯電漲5.94%；台積電ADR溢價約9.23%",
+   "美國11月ISM製造業指數55.4（預估55.0）；10月JOLTS職缺升至約2.5年高",
+   "10年期殖利率升破5%、美元連4漲約0.4%；油價大漲約5%、黃金跌0.5%"
+  ],
+  "today": [
+   "21:15 美國11月ADP民間就業（預估+8萬，前值+8.6萬）",
+   "23:30 美國EIA原油庫存",
+   "輝達法務長Tim Teter接受眾議院訪談",
+   "Salesforce、Snowflake、Netskope美東12/2盤後財報（台灣12/3清晨）"
+  ],
+  "next": [
+   "21:30 美國初領失業金人數（預估19.5萬，前值18.9萬）",
+   "23:00 美國11月ISM服務業指數（預估54.5，前值54.5）",
+   "黃仁勳預計出席參議院銀行委員會出口管制公開聽證",
+   "Kroger、Dollar General盤前財報；Veeva、Ulta、DocuSign盤後財報",
+   "聯準會緘默期中；12/4公布11月非農就業"
+  ]
+ },
+ "sources": [
+  {"t": "經濟日報｜美股收盤／三大指數收紅 費半大漲4.7% 黃仁勳聽證輝達反彈領AI股續漲", "u": "https://money.udn.com/money/story/123398/9914481"},
+  {"t": "經濟日報｜台積電ADR大漲3.5% 日月光聯電猛飆 台指期夜盤勁揚743點", "u": "https://money.udn.com/money/story/123398/9914483"},
+  {"t": "鉅亨網｜〈美股盤後〉AI交易熱再起 標普、那指12月開紅盤", "u": "https://news.cnyes.com/news/id/6677098"},
+  {"t": "N環球｜US Stocks Rally as Job Openings Hit Two-and-a-Half-Year High", "u": "https://nglobenews.com/en/article/us-stocks-december-rally-jolts-ism-pmi-treasury-five-percent-2026-12-01"},
+  {"t": "中央社｜新台幣升0.3分 收32.943元", "u": "https://www.cna.com.tw/news/afe/202612010204.aspx"},
+  {"t": "Day Trading Toolkit｜Weekly Market Insights: Nov 30–Dec 4, 2026", "u": "https://daytradingtoolkit.com/market-insights/weekly-market-insights-november-30-december-4-2026"}
+ ]
+}
