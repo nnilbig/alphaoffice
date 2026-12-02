@@ -1,0 +1,110 @@
+{
+ "agent": "brown",
+ "date": "2026-12-03",
+ "time": "07:43",
+ "summary": "AI晶片股反彈熄火，費半跌2.59%、台積電ADR跌2.04%至370.61美元，對台股電子權值偏壓；觀察：美國10年期殖利率連兩日站上5%（5.075%）、美元升至2025年3月以來高點，今晚黃仁勳赴參院作證與明晚非農是利率與AI題材雙重變數。",
+ "cols": [
+  "國際指標",
+  "收盤",
+  "漲跌"
+ ],
+ "kpis": [
+  {
+   "label": "道瓊（12/2）",
+   "value": "51,257.32",
+   "chg": "+321.99（+0.63%）",
+   "dir": "up"
+  },
+  {
+   "label": "S&P 500（12/2）",
+   "value": "7,401.26",
+   "chg": "-2.94（-0.04%）",
+   "dir": "down"
+  },
+  {
+   "label": "那斯達克（12/2）",
+   "value": "24,689.01",
+   "chg": "-111.03（-0.45%）",
+   "dir": "down"
+  },
+  {
+   "label": "費城半導體指數（12/2）",
+   "value": "9,626.80",
+   "chg": "-256.39（-2.59%）",
+   "dir": "down"
+  },
+  {
+   "label": "台積電 ADR（12/2）",
+   "value": "370.61",
+   "chg": "-7.71（-2.04%）",
+   "dir": "down"
+  },
+  {
+   "label": "美國10年期公債殖利率（12/2）",
+   "value": "5.075%",
+   "chg": "+2.2個基點",
+   "dir": "up"
+  },
+  {
+   "label": "新台幣（12/2收盤）",
+   "value": "32.991",
+   "chg": "貶4.8分",
+   "dir": "down"
+  },
+  {
+   "label": "黃金期貨（12/2）",
+   "value": "3,651.90",
+   "chg": "+51.50（+1.4%）",
+   "dir": "up"
+  }
+ ],
+ "days": {
+  "prev": [
+   "美股12/2漲跌互見：道瓊連7漲收51,257點，那指跌0.45%，費半重挫2.59%",
+   "輝達跌約3%收151.72美元；黃仁勳週二眾院閉門作證約12小時，議員對晶片走私疑慮未解",
+   "美國11月ADP民間就業+7.6萬，較10月回升但仍偏弱",
+   "資金轉向醫療股：類股漲1.7%，安進獲富國調升評等漲3.4%",
+   "10年期殖利率5.075%、2年期4.864%；WTI 1月期油+0.7%至86.99美元",
+   "盤後：Salesforce警示強勢美元衝擊財測跌約10%，Snowflake漲約8%"
+  ],
+  "today": [
+   "21:30 美國初領失業救濟金人數",
+   "23:00 美國11月ISM服務業指數（10月54.5）、10月工廠訂單",
+   "黃仁勳出席美國參議院銀行委員會作證（時間未公布）",
+   "Kroger、Dollar General盤前財報；Ulta、DocuSign、Veeva盤後財報（台灣12/4清晨）",
+   "聯準會官員處於緘默期，本週無公開談話"
+  ],
+  "next": [
+   "12/4 21:30 美國11月非農就業：預估約+8.75萬、失業率4.1%、時薪年增約3%",
+   "AWS re:Invent於12/4閉幕",
+   "下週FOMC 12/8–9召開，市場幾乎完全反映升息1碼",
+   "12/17 美國商務部長盧特尼克赴參院說明輝達相關議題"
+  ]
+ },
+ "sources": [
+  {
+   "t": "經濟日報｜美股收盤／AI反彈熄火 輝達跌3% 資金轉向醫療股 道瓊漲322點",
+   "u": "https://money.udn.com/money/story/123398/9916941"
+  },
+  {
+   "t": "華視（中央社）｜AI概念股走跌 美股收盤漲跌互見",
+   "u": "https://news.cts.com.tw/cna/general/202612/202612033107877.html"
+  },
+  {
+   "t": "Yahoo股市（中央社）｜台積電ADR2日下跌7.71美元跌幅2.04%",
+   "u": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BBadr2%E6%97%A5%E4%B8%8B%E8%B7%8C7-71%E7%BE%8E%E5%85%83%E8%B7%8C%E5%B9%852-04-%E6%8A%98%E5%8F%B0%E8%82%A12445-36%E5%85%83-215158618.html"
+  },
+  {
+   "t": "N環球｜Wall Street Split as Dow Extends Winning Streak to Seven Days",
+   "u": "https://nglobenews.com/en/article/us-stocks-close-dec2-dow-nasdaq-split-2026-12-02"
+  },
+  {
+   "t": "Gotrade｜US Market Week Ahead: Jobs Data, Fed and Earnings",
+   "u": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-11-30/"
+  },
+  {
+   "t": "Wisevoter｜November Jobs Report to Land December 4",
+   "u": "https://wisevoter.com/world/us/2026/12/02/november-jobs-report-december-4-2026"
+  }
+ ]
+}
