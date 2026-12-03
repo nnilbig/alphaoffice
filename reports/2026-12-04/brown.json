@@ -1,0 +1,101 @@
+{
+ "agent": "brown",
+ "date": "2026-12-04",
+ "time": "07:42",
+ "summary": "費半大漲3.90%重返萬點、台積電ADR反彈1.47%至376.05美元，對今日台股電子權值偏多；觀察：美國10年期殖利率仍在5.07%高檔，今晚21:30公布11月非農（市場預估9.2萬人），將左右下週12/9聯準會升息預期。",
+ "cols": [
+  "國際指標",
+  "收盤",
+  "漲跌"
+ ],
+ "kpis": [
+  {
+   "label": "道瓊（12/3）",
+   "value": "51,156.87",
+   "chg": "-100.45（-0.20%）",
+   "dir": "down"
+  },
+  {
+   "label": "S&P 500（12/3）",
+   "value": "7,405.98",
+   "chg": "+4.72（+0.06%）",
+   "dir": "up"
+  },
+  {
+   "label": "那斯達克（12/3）",
+   "value": "24,773.02",
+   "chg": "+84.01（+0.34%）",
+   "dir": "up"
+  },
+  {
+   "label": "費城半導體指數（12/3）",
+   "value": "10,002.29",
+   "chg": "+375.50（+3.90%）",
+   "dir": "up"
+  },
+  {
+   "label": "台積電 ADR（12/3）",
+   "value": "376.05",
+   "chg": "+5.44（+1.47%）",
+   "dir": "up"
+  },
+  {
+   "label": "美國10年期公債殖利率（12/3）",
+   "value": "5.0744%",
+   "chg": "+1.21個基點",
+   "dir": "up"
+  },
+  {
+   "label": "新台幣（12/3收盤）",
+   "value": "32.946",
+   "chg": "升4.5分",
+   "dir": "up"
+  }
+ ],
+ "days": {
+  "prev": [
+   "12/3美股：道瓊跌0.20%終止7連漲，S&P微漲0.06%、那指漲0.34%",
+   "晶片股反彈：AMD漲7.15%、美光漲5.78%、Marvell漲4.89%、英特爾漲4.23%；輝達跌0.76%",
+   "黃仁勳出席參院聽證，議員追問晶片流向中國等議題",
+   "美國國安局示警企業升級資安防護，資安股大漲：Palo Alto漲逾14%、CrowdStrike漲13.6%",
+   "美國上週初領失業金人數18.1萬人；ADP 11月民間就業增7.6萬人，低於預期8萬"
+  ],
+  "today": [
+   "21:30 美國11月非農就業：預估增9.2萬人（前值16.5萬）",
+   "21:30 失業率預估4.1%持平；時薪預估月增0.3%（前值0.4%）",
+   "非農為12/9聯準會會議前最後一份重要就業數據"
+  ],
+  "next": [
+   "12/7（一）美國3年期公債標售",
+   "12/8（二）晚間 聯準會兩天會議開始；21:30 美國10月貿易收支、第三季生產力修正值",
+   "12/10（四）03:00 聯準會利率決議與經濟預測，市場預期升息一碼機率逾九成（現行3.75%–4%）",
+   "12/10（四）21:30 美國11月CPI"
+  ]
+ },
+ "sources": [
+  {
+   "t": "自由財經｜美股收盤》道瓊中止連7紅！費半勁揚3.9％ 台積電ADR漲逾1％",
+   "u": "https://ec.ltn.com.tw/article/breakingnews/5662480"
+  },
+  {
+   "t": "Motley Fool｜Stock Market Today, Dec. 3: Cybersecurity Stocks Soar as Nvidia Faces Congress",
+   "u": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
+  },
+  {
+   "t": "Kitco｜Gold surges above $3,750 as U.S. jobless claims fall",
+   "u": "https://www.kitco.com/news/article/2026-12-03/gold-surges-above-3750-silver-rallies-us-jobless-claims-fall-kitco-am"
+  },
+  {
+   "t": "中央社｜新台幣升4.5分 收32.946元",
+   "u": "https://www.cna.com.tw/news/afe/202612030196.aspx"
+  },
+  {
+   "t": "Newsquawk｜PREVIEW: US November 2026 jobs data",
+   "u": "https://www.newsquawk.com/headlines/preview-us-november-2026-jobs-data-is-due-on-4th-december-at-1330gmt0830est"
+  },
+  {
+   "t": "搜狐｜美債價格在非農前夜衝高回落",
+   "u": "https://www.sohu.com/a/1110077919_130887"
+  }
+ ]
+}
