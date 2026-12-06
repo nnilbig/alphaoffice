@@ -1,0 +1,103 @@
+{
+ "agent": "brown",
+ "date": "2026-12-07",
+ "time": "07:47",
+ "summary": "上週五（12/4）美國11月非農意外減少6千人、輝達宣布延後提交10-Q並重挫7.81%，費半大跌6.40%、台積電ADR跌4.69%至358.41美元，今日台股電子權值承壓；觀察：本週12/9聯準會決議（市場高度預期升息1碼）與12/10美國CPI是主要變數。",
+ "cols": [
+  "國際指標",
+  "收盤",
+  "漲跌"
+ ],
+ "kpis": [
+  {
+   "label": "道瓊（12/4）",
+   "value": "50,760.79",
+   "chg": "-396.08（-0.77%）",
+   "dir": "down"
+  },
+  {
+   "label": "S&P 500（12/4）",
+   "value": "7,297.07",
+   "chg": "-108.91（-1.47%）",
+   "dir": "down"
+  },
+  {
+   "label": "那斯達克（12/4）",
+   "value": "24,186.78",
+   "chg": "-586.24（-2.37%）",
+   "dir": "down"
+  },
+  {
+   "label": "費城半導體指數（12/4）",
+   "value": "9,362.48",
+   "chg": "-639.81（-6.40%）",
+   "dir": "down"
+  },
+  {
+   "label": "台積電 ADR（12/4）",
+   "value": "358.41",
+   "chg": "-4.69%",
+   "dir": "down"
+  },
+  {
+   "label": "美國10年期公債殖利率（12/4）",
+   "value": "約5.02%",
+   "chg": "非農後回落",
+   "dir": "down"
+  },
+  {
+   "label": "新台幣（12/4收盤）",
+   "value": "32.981",
+   "chg": "貶3.5分",
+   "dir": "down"
+  }
+ ],
+ "days": {
+  "prev": [
+   "12/4美股全面收黑：那指跌2.37%、S&P跌1.47%、道瓊跌0.77%；週線那指小漲約0.2%",
+   "美國11月非農減少6千人，遠低於預期的約8.6萬人；9、10月合計下修7.8萬人，失業率降至4.0%",
+   "輝達跌7.81%：公司通知延後提交季報10-Q，稱將於12/9前補交",
+   "WSJ報導OpenAI本季營收恐低於內部目標約2成，甲骨文跌9.44%、CoreWeave跌約12%、微軟跌3.66%",
+   "晶片股重挫：AMD跌8.01%、博通跌7.82%、應材跌6.53%、美光跌4.47%；日月光ADR跌4.26%、聯電ADR跌4.35%"
+  ],
+  "today": [
+   "12/7歐元區公布第三季GDP修正值、德國10月工廠訂單",
+   "22:00–翌日02:00 禮來創新日（Innovation Day）",
+   "美股盤後 Toll Brothers 公布財報",
+   "12/8 00:00 紐約聯儲消費者預期調查"
+  ],
+  "next": [
+   "12/8 澳洲央行利率決議（市場預期按兵不動）；日本公布第三季GDP終值",
+   "12/8 中國公布11月進出口數據；台灣公布11月CPI、PPI",
+   "12/8 21:30 美國公布貿易收支、第三季生產力修正值；FOMC會議當日開議（12/8–12/9）",
+   "12/8 美股盤後 Lululemon 公布財報；SpaceX部分股份解禁",
+   "後續：12/10 03:00 聯準會決議、12/10 21:30 美國11月CPI、12/10 06:00 博通財報電話會議"
+  ]
+ },
+ "sources": [
+  {
+   "t": "鉅亨網｜〈美股盤後〉非農意外爆冷 輝達下殺近8% 台積電ADR跌超4% 費半崩逾6%",
+   "u": "https://news.cnyes.com/news/id/6681027"
+  },
+  {
+   "t": "AP/Yahoo Finance｜How major US stock indexes fared Friday 12/4/2026",
+   "u": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-211829885.html"
+  },
+  {
+   "t": "中央社｜新台幣貶3.5分 收32.981元",
+   "u": "https://www.cna.com.tw/news/afe/202612040173.aspx"
+  },
+  {
+   "t": "FinanceFeeds｜Dow Jones 50,760: Fed Hike Week After Payrolls Fell 6,000",
+   "u": "https://financefeeds.com/dow-jones-50760-saturday-week-ahead-fed-hike-after-payrolls-fall-bull-51257-bear-50183/"
+  },
+  {
+   "t": "MoneyDJ｜下週(12/7-12/11)全球重要經濟數據預告",
+   "u": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=e63197e2-f34b-4ee4-8f33-7e1d04aa262e"
+  },
+  {
+   "t": "TradingKey｜一週前瞻：聯準會決議與11月CPI接力，博通財報",
+   "u": "https://tradingkey.com/zh-hant/analysis/stocks/us-stock/262336405-week-ahead-fed-decision-nov-cpi-broadcom-earnings-micron-buyback-spacex-lockup-tradingkey"
+  }
+ ]
+}
