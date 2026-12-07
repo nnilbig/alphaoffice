@@ -1,0 +1,109 @@
+{
+ "agent": "brown",
+ "date": "2026-12-08",
+ "time": "07:41",
+ "summary": "週一（12/7）輝達延遲10-Q與執行長爭議續發酵再跌5.72%、特斯拉與SpaceX合併破局重挫10.36%，費半跌3.96%跌破9,000點、台積電ADR跌4.91%至340.80美元，今日台股電子權值續受壓；觀察：12/9聯準會決議（市場普遍預期升息1碼至4.00%–4.25%）與12/10美國11月CPI為本週關鍵。",
+ "cols": [
+  "國際指標",
+  "收盤",
+  "漲跌"
+ ],
+ "kpis": [
+  {
+   "label": "道瓊（12/7）",
+   "value": "50,420.61",
+   "chg": "-340.18（-0.67%）",
+   "dir": "down"
+  },
+  {
+   "label": "S&P 500（12/7）",
+   "value": "7,222.54",
+   "chg": "-74.53（-1.02%）",
+   "dir": "down"
+  },
+  {
+   "label": "那斯達克（12/7）",
+   "value": "23,826.04",
+   "chg": "-360.74（-1.49%）",
+   "dir": "down"
+  },
+  {
+   "label": "費城半導體指數（12/7）",
+   "value": "8,991.85",
+   "chg": "-370.64（-3.96%）",
+   "dir": "down"
+  },
+  {
+   "label": "台積電 ADR（12/7）",
+   "value": "340.80",
+   "chg": "-4.91%",
+   "dir": "down"
+  },
+  {
+   "label": "美國10年期公債殖利率（12/7）",
+   "value": "約5.00%",
+   "chg": "小幅回落",
+   "dir": "down"
+  },
+  {
+   "label": "新台幣（12/7收盤）",
+   "value": "32.955",
+   "chg": "升值2.6分",
+   "dir": "up"
+  },
+  {
+   "label": "黃金（12/7）",
+   "value": "3,803.90",
+   "chg": "+0.54%",
+   "dir": "up"
+  }
+ ],
+ "days": {
+  "prev": [
+   "美股四大指數全收黑，收在11月下旬以來低點；VIX升至23.96",
+   "輝達跌5.72%：延遲提交10-Q、內控重大缺失，董事會調查黃仁勳利益衝突與出口管制疑慮；黃仁勳12/10將出席眾院情報委員會閉門聽證",
+   "特斯拉與SpaceX因估值等條件談不攏終止合併，特斯拉重挫10.36%",
+   "記憶體股重挫：美光-6.73%、SanDisk-11.35%；日月光ADR-5.88%、聯電ADR-4.12%",
+   "Meta在歐洲推出AI助理漲3.98%；美股本週起啟動每日23小時交易"
+  ],
+  "today": [
+   "澳洲央行利率決議，市場預期維持4.85%不變",
+   "中國11月貿易數據",
+   "美國10月貿易收支、第三季非農生產力與單位勞動成本、EIA短期能源展望",
+   "財報：Adobe（美股盤後）"
+  ],
+  "next": [
+   "12/9（台北時間12/10凌晨3:00）FOMC決議與點陣圖，市場普遍預期升息1碼至4.00%–4.25%，華許凌晨3:30記者會",
+   "12/9 加拿大央行（預期升息1碼至2.75%）、紐西蘭央行（預期升息1碼至3.00%）決議",
+   "12/9 中國11月CPI、PPI；美國11月成屋銷售",
+   "12/9 博通財報（市場預估EPS 3.82美元、營收349億美元），另有Synopsys",
+   "12/10 美國11月CPI，市場預估年增3.7%、核心年增2.9%"
+  ]
+ },
+ "sources": [
+  {
+   "t": "鉅亨網｜〈美股盤後〉特斯拉崩10% 輝達再挫近6% 費半摔約4% 台積ADR失守350美元",
+   "u": "https://news.cnyes.com/news/id/6683755"
+  },
+  {
+   "t": "聯合新聞網｜美股收盤／四大指數收黑 費半挫跌4%",
+   "u": "https://udn.com/news/story/6811/9926194"
+  },
+  {
+   "t": "The Motley Fool｜Stock Market Today, Dec. 7",
+   "u": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-tumbles-as-nvidia-s-ceo-controversy-and-anthropic-s-ai-slowdown-warning-rattle-wall-street/"
+  },
+  {
+   "t": "鉅亨網｜台股崩跌 台幣逆勢升2.6分收32.955元",
+   "u": "https://news.cnyes.com/news/id/6683013"
+  },
+  {
+   "t": "Newsquawk｜Week in Focus: December 7-11th 2026",
+   "u": "https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp"
+  },
+  {
+   "t": "CMC Markets｜The week ahead: Fed meeting, US CPI, Broadcom earnings",
+   "u": "https://www.cmcmarkets.com/en-gb/news-and-analysis/the-week-ahead-fed-meeting-us-cpi-broadcom-earnings"
+  }
+ ]
+}
