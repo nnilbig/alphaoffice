@@ -1,0 +1,50 @@
+{
+ "agent": "white",
+ "date": "2026-12-08",
+ "time": "08:20",
+ "summary": "12/7台股重挫2,077點、三大法人合計賣超207.31億元，夜盤台指期再跌377點，美股輝達與費半續弱，今天開盤前外部壓力仍重；不過同晚公布的11月營收多家仍強，基本面數字與市場情緒出現落差，本週後半還有FOMC與美國CPI兩大事件。",
+ "obs": [
+  {
+   "text": "夜盤台指期收38,534點、較加權前收38,886點再低約350點，台積電ADR跌4.91%，留意開盤承接力道。",
+   "from": "Mikan・盤勢"
+  },
+  {
+   "text": "輝達延遲10-Q、內控缺失與董事會調查持續發酵，黃仁勳12/10出席眾院閉門聽證，牽動AI供應鏈情緒。",
+   "from": "Hojicha・國際"
+  },
+  {
+   "text": "12/10凌晨3:00 FOMC決議，市場普遍預期升息1碼至4.00%–4.25%；12/10晚間美國11月CPI。",
+   "from": "Hojicha・國際"
+  },
+  {
+   "text": "重挫中11月營收仍亮眼：創意年增118.52%、精成科年增86.06%，今日鴻海、精成科等法說可對照。",
+   "from": "Nori・產業"
+  },
+  {
+   "text": "外資台指期淨空單減6,608口至96,978口、跌破10萬口；新台幣逆勢升2.6分收32.955元。",
+   "from": "Mikan・盤勢"
+  }
+ ],
+ "sources": [
+  {
+   "t": "鉅亨網｜〈美股盤後〉特斯拉崩10% 輝達再挫近6% 費半摔約4% 台積ADR失守350美元",
+   "u": "https://news.cnyes.com/news/id/6683755"
+  },
+  {
+   "t": "中央社｜三大法人賣超台股207.31億元",
+   "u": "https://www.cna.com.tw/news/afe/202612070143.aspx"
+  },
+  {
+   "t": "經濟日報｜外資賣超107億調節主動ETF 台指期淨空單跌破10萬口",
+   "u": "https://money.udn.com/money/story/5607/9925538"
+  },
+  {
+   "t": "口袋學堂｜【12/7 台股收盤】跌逾 2,000 點，0050 換股名單",
+   "u": "https://www.pocket.tw/school/articles/article-mxcw7hca/"
+  },
+  {
+   "t": "CMC Markets｜The week ahead: Fed meeting, US CPI, Broadcom earnings",
+   "u": "https://www.cmcmarkets.com/en-gb/news-and-analysis/the-week-ahead-fed-meeting-us-cpi-broadcom-earnings"
+  }
+ ]
+}
