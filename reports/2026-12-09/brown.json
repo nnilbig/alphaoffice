@@ -1,0 +1,109 @@
+{
+ "agent": "brown",
+ "date": "2026-12-09",
+ "time": "07:42",
+ "summary": "週二（12/8）美股科技反彈、微軟大漲4%帶動那斯達克+0.84%，但費半仍跌0.65%、台積電ADR跌0.93%至337.64美元，半導體未同步回穩；觀察：聯準會決議落在台灣時間12/10凌晨3點（市場普遍預期升息1碼至4.00%–4.25%），加上博通財報與12/10美國11月CPI，為台股電子股近兩日的主要外部變數。",
+ "cols": [
+  "國際指標",
+  "收盤",
+  "漲跌"
+ ],
+ "kpis": [
+  {
+   "label": "道瓊（12/8）",
+   "value": "50,738.80",
+   "chg": "+318.19（+0.63%）",
+   "dir": "up"
+  },
+  {
+   "label": "S&P 500（12/8）",
+   "value": "7,257.08",
+   "chg": "+34.54（+0.48%）",
+   "dir": "up"
+  },
+  {
+   "label": "那斯達克（12/8）",
+   "value": "24,026.11",
+   "chg": "+200.07（+0.84%）",
+   "dir": "up"
+  },
+  {
+   "label": "費城半導體指數（12/8）",
+   "value": "8,933.82",
+   "chg": "-58.02（-0.65%）",
+   "dir": "down"
+  },
+  {
+   "label": "台積電 ADR（12/8）",
+   "value": "337.64",
+   "chg": "-0.93%",
+   "dir": "down"
+  },
+  {
+   "label": "美國10年期公債殖利率（12/8）",
+   "value": "約5.00%–5.03%",
+   "chg": "持平至+3bp",
+   "dir": "flat"
+  },
+  {
+   "label": "新台幣（12/8收盤）",
+   "value": "32.979",
+   "chg": "貶值2.4分",
+   "dir": "down"
+  },
+  {
+   "label": "WTI原油（1月期，12/8）",
+   "value": "82.29",
+   "chg": "+0.70（+0.86%）",
+   "dir": "up"
+  }
+ ],
+ "days": {
+  "prev": [
+   "美股12/8四大指數中道瓊、S&P、那指收紅，道瓊終止3連跌；費半-0.65%逆勢收黑",
+   "微軟+4.0%收476.88美元，向國會提出AI安全監管框架；特斯拉再跌0.9%，SpaceX+5.4%",
+   "輝達收129.86美元（約-0.8%）；美司法部起訴3人涉將逾25億美元輝達伺服器轉運中國，延遲的10-Q預定12/9公布",
+   "美國Q3非農生產力+4.9%創2020年來最快；11月NFIB小企業信心95.2為兩年低；10月貿易逆差擴大至1,203億美元",
+   "金價約3,783美元、近乎持平；布蘭特原油2月期收90.75美元（+0.96%）"
+  ],
+  "today": [
+   "12/9 22:45 加拿大央行利率決議，市場預期升息1碼至2.75%",
+   "12/9 23:00 美國11月成屋銷售（前值375萬戶）、10月批發庫存終值",
+   "12/9 23:30 美國EIA原油庫存（前值+330萬桶）",
+   "輝達延遲提交的季報（10-Q）預定美國時間12/9公布"
+  ],
+  "next": [
+   "12/10 03:00 聯準會利率決議與點陣圖，預期升息1碼至4.00%–4.25%；03:30 主席華許記者會",
+   "12/10 清晨 博通（預估EPS 3.83美元）、Adobe 美股盤後公布財報",
+   "12/10 16:30 瑞士央行決議（預期維持0%）；12/10 美國時間黃仁勳出席眾議院情報委員會",
+   "12/10 21:30 美國11月CPI（預期月增-0.1%、年增3.7%）與初領失業金人數（預期19.3萬）",
+   "12/11 凌晨 美國30年期公債增額標售220億美元；12/11 清晨 好市多財報"
+  ]
+ },
+ "sources": [
+  {
+   "t": "自由財經｜美股收盤》科技股領漲！美股多收紅 台積電ADR跌0.93％",
+   "u": "https://ec.ltn.com.tw/article/breakingnews/5667154"
+  },
+  {
+   "t": "Yahoo奇摩股市｜台積電ADR跌0.93% 聯電ADR收紅",
+   "u": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E8%B7%8C0-93-%E8%81%AF%E9%9B%BBadr%E6%94%B6%E7%B4%85-230000910.html"
+  },
+  {
+   "t": "The Motley Fool｜Stock Market Today, Dec. 8: Nasdaq Rebounds as Microsoft Surges 4%",
+   "u": "https://fool.com/coverage/stock-market-today/2026/12/08/stock-market-today-dec-8-nasdaq-rebounds-as-microsoft-surges-4-and-ai-stocks-find-their-footing"
+  },
+  {
+   "t": "Eurasia Business News｜U.S. Stocks Edge Higher Before the Fed, Oil price at $82",
+   "u": "https://eurasiabusinessnews.com/2026/12/08/stock-market-today-december-8-2026-u-s-stocks-edge-higher-before-the-fed-as-teslas-slide-deepens-oil-price-at-82"
+  },
+  {
+   "t": "Yahoo Finance／Investing.com｜Fed decision and CPI: key economic events for Dec 8–11",
+   "u": "https://finance.yahoo.com/economy/policy/articles/fed-decision-cpi-key-economic-212327801.html"
+  },
+  {
+   "t": "中央社｜新台幣貶2.4分 收32.979元",
+   "u": "https://www.cna.com.tw/news/afe/202612080187.aspx"
+  }
+ ]
+}
