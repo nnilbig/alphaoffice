@@ -1,0 +1,46 @@
+{
+ "agent": "white",
+ "date": "2026-12-09",
+ "time": "08:20",
+ "summary": "12/8台股盤中震盪逾千點後小漲90點，但三大法人合計賣超約282億元、外資連3賣；夜間費半與台積電ADR續黑、台指期夜盤跌101點，而11月營收多家大幅年增，基本面與觀望情緒並存，焦點在台灣時間12/10凌晨的聯準會決議。",
+ "obs": [
+  {
+   "text": "聯準會決議於台灣時間12/10 03:00公布，市場普遍預期升息1碼至4.00%–4.25%，03:30主席記者會",
+   "from": "Hojicha・國際"
+  },
+  {
+   "text": "台指期夜盤跌101點，費半-0.65%、台積電ADR-0.93%，開盤留意能否守住38,976點平盤",
+   "from": "Mikan・盤勢"
+  },
+  {
+   "text": "外資連3賣累計768.71億元、投信連2賣，外資台指期淨空單97,085口",
+   "from": "Mikan・盤勢"
+  },
+  {
+   "text": "輝達延遲的季報（10-Q）預定美國時間12/9公布，AI伺服器供應鏈留意後續",
+   "from": "Nori・產業"
+  },
+  {
+   "text": "11月營收續強：緯創5,608.67億元創單月新高、南亞科年增365.4%；今日廣達、國巨等多場法說",
+   "from": "Nori・產業"
+  }
+ ],
+ "sources": [
+  {
+   "t": "知新聞｜費半、輝達及台積電ADR再收黑 台指期夜盤跌101點",
+   "u": "https://www.knews.com.tw/news/743E004AC87033154AC5208A71514832"
+  },
+  {
+   "t": "時報資訊｜台股翻紅誰在買？三大法人倒貨281億",
+   "u": "https://www.chinatimes.com/realtimenews/20261208003192-260410"
+  },
+  {
+   "t": "Yahoo Finance／Investing.com｜Fed decision and CPI: key economic events for Dec 8–11",
+   "u": "https://finance.yahoo.com/economy/policy/articles/fed-decision-cpi-key-economic-212327801.html"
+  },
+  {
+   "t": "鉅亨網｜營收速報 - 12月8日台股大型公司11月營收一覽",
+   "u": "https://news.cnyes.com/news/id/6683831"
+  }
+ ]
+}
