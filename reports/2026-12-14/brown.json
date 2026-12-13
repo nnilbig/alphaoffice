@@ -1,0 +1,108 @@
+{
+ "agent": "brown",
+ "date": "2026-12-14",
+ "time": "07:32",
+ "summary": "上週五（12/11）費半反彈4.24%、台積電ADR漲2.07%，但道瓊與S&P 500全週仍跌逾3%；Fed剛升息至4.00–4.25%，本週焦點在12/15美國PPI、12/17美光財報與ECB、12/18日銀決議，升息循環仍是壓制科技股評價的主軸。",
+ "cols": [
+  "國際指標",
+  "收盤",
+  "漲跌"
+ ],
+ "kpis": [
+  {
+   "label": "道瓊",
+   "value": "48,993.88",
+   "chg": "-154.71（-0.31%）",
+   "dir": "down"
+  },
+  {
+   "label": "S&P 500",
+   "value": "7,066.17",
+   "chg": "+19.60（+0.28%）",
+   "dir": "up"
+  },
+  {
+   "label": "那斯達克",
+   "value": "23,587.96",
+   "chg": "+253.62（+1.09%）",
+   "dir": "up"
+  },
+  {
+   "label": "費城半導體指數",
+   "value": "9,167.84",
+   "chg": "+372.89（+4.24%）",
+   "dir": "up"
+  },
+  {
+   "label": "台積電 ADR",
+   "value": "—",
+   "chg": "+2.07%",
+   "dir": "up"
+  },
+  {
+   "label": "美國10年期公債殖利率",
+   "value": "4.882%",
+   "chg": "-4.6bp",
+   "dir": "down"
+  },
+  {
+   "label": "新台幣（12/11收盤）",
+   "value": "33.096",
+   "chg": "貶0.088元",
+   "dir": "down"
+  },
+  {
+   "label": "WTI原油（1月）",
+   "value": "77.20",
+   "chg": "-4.71（-5.75%）",
+   "dir": "down"
+  }
+ ],
+ "days": {
+  "prev": [
+   "12/11美股：那指漲1.09%、費半漲4.24%，道瓊跌0.31%；道瓊全週跌3.48%、S&P 500跌3.16%",
+   "晶片股反彈：博通+8.72%、美光+6.62%、Meta+5.85%、輝達+1.56%",
+   "Fed於12/9升息1碼至4.00–4.25%；11月CPI年增3.7%，市場預期2027年還有升息",
+   "美眾議院以213比208通過限制對伊朗戰爭，WTI跌5.75%、布蘭特跌6%至8月以來低點",
+   "新台幣12/11收33.096元、貶值0.088元"
+  ],
+  "today": [
+   "日本12月短觀報告（日本時間今日公布）",
+   "G20領袖峰會12/14–15在美國佛州舉行",
+   "甲骨文（Oracle）美國時間12/14公布財報，AI資本支出動向受關注",
+   "白宮針對Fed理事Lisa Cook的調查委員會開會（美國時間12/14）"
+  ],
+  "next": [
+   "美國11月PPI：12/15 台灣時間21:30",
+   "美國紐約州製造業指數（12/15公布）",
+   "G20峰會第二天；甲骨文財報後首個交易日反應",
+   "本週後續：12/16零售銷售、12/17美光財報與ECB決議、12/18日銀決議與美股四巫日"
+  ]
+ },
+ "sources": [
+  {
+   "t": "自由財經｜美股收盤》晶片股反彈！費半勁揚4.24%、台積電ADR漲2.07%",
+   "u": "https://ec.ltn.com.tw/article/breakingnews/5670520"
+  },
+  {
+   "t": "Investrade｜Market Review December 11, 2026",
+   "u": "https://investrade.com/market-review-december-11-2026/"
+  },
+  {
+   "t": "STL.News｜Stock Market Closing Report December 11, 2026",
+   "u": "https://www.stl.news/stock-market-closing-report-december-11-2026/"
+  },
+  {
+   "t": "Focus Taiwan｜新台幣12/11收盤",
+   "u": "https://focustaiwan.tw/business/202612110013"
+  },
+  {
+   "t": "Finviz｜The Week Ahead: Inflation Data, Final Triple Witching of 2026",
+   "u": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026"
+  },
+  {
+   "t": "Reuters via Devdiscourse｜Take Five: 2026's last act",
+   "u": "https://www.devdiscourse.com/article/international/4019912-graphic-take-five-2026s-last-act"
+  }
+ ]
+}
