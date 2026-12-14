@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T08:31:13+08:00",
+ "updated": "2026-12-14T14:10:43+08:00",
  "reports": [
   {
    "agent": "brown",
@@ -14,7 +14,8 @@
   {
    "agent": "orange",
    "date": "2026-12-14",
-   "time": "08:08"
+   "time": "08:08",
+   "closeTime": "14:10"
   },
   {
    "agent": "white",
