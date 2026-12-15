@@ -1,0 +1,109 @@
+{
+ "agent": "brown",
+ "date": "2026-12-16",
+ "time": "07:33",
+ "summary": "美國11月核心PPI月增0.4%高於預期、紐約Fed威廉斯放鷹，市場押注1月升息機率逾8成，道瓊重挫786點、四大指數全黑；費半由盤中大漲2.7%翻黑、台積電ADR跌1.79%，今晚美國零售銷售為下一個關鍵。",
+ "cols": [
+  "國際指標",
+  "收盤",
+  "漲跌"
+ ],
+ "kpis": [
+  {
+   "label": "道瓊",
+   "value": "47,713.51",
+   "chg": "-786.04（-1.62%）",
+   "dir": "down"
+  },
+  {
+   "label": "S&P 500",
+   "value": "6,893.46",
+   "chg": "-91.12（-1.30%）",
+   "dir": "down"
+  },
+  {
+   "label": "那斯達克",
+   "value": "23,106.43",
+   "chg": "-202.32（-0.87%）",
+   "dir": "down"
+  },
+  {
+   "label": "費城半導體指數",
+   "value": "8,840.19",
+   "chg": "-45.90（-0.52%）",
+   "dir": "down"
+  },
+  {
+   "label": "台積電 ADR",
+   "value": "317.41",
+   "chg": "-1.79%",
+   "dir": "down"
+  },
+  {
+   "label": "美國10年期公債殖利率",
+   "value": "4.839%",
+   "chg": "-2.0 bp",
+   "dir": "down"
+  },
+  {
+   "label": "新台幣（12/15收盤）",
+   "value": "33.118",
+   "chg": "貶7.8分",
+   "dir": "down"
+  },
+  {
+   "label": "黃金",
+   "value": "3,725.50",
+   "chg": "+35.90（+0.97%）",
+   "dir": "up"
+  }
+ ],
+ "days": {
+  "prev": [
+   "12/15 美股四大指數收黑，道瓊連5跌，道瓊與那指今年漲幅全數抹去",
+   "美國11月PPI月減0.1%符預期，核心PPI月增0.4%高於預期0.2%；年增5.7%",
+   "紐約Fed總裁威廉斯稱明年可能需升息；CME FedWatch 1月升息機率82.7%",
+   "甲骨文財報優於預期、大漲9.9%；輝達跌約3.5%創今年新低",
+   "原油跌約2%至4個月低點（收75.85美元）；台指期夜盤跌196點至35,788"
+  ],
+  "today": [
+   "15:00 英國11月CPI（預期年增3.7%，前值3.6%）",
+   "17:00 歐元區12月製造業／服務業PMI初值（德國16:30、英國17:30）",
+   "21:30 美國11月零售銷售（預期月增0.0%，前值+0.2%）",
+   "22:45 美國12月S&P Global PMI初值；另有美國11月工業生產",
+   "週四05:45 紐西蘭Q3 GDP；08:30 澳洲11月就業數據"
+  ],
+  "next": [
+   "20:00 英國央行利率決策（市場預期升息1碼至4.25%或按兵不動，看法分歧）",
+   "21:15 歐洲央行利率決策（預期升息1碼，存款利率至2.75%），21:45 拉加德記者會",
+   "美國12月費城Fed製造業指數、11月新屋開工與營建許可",
+   "日本央行週五（12/18）公布決策，市場預期升息至1.50%；同日日本11月CPI"
+  ]
+ },
+ "sources": [
+  {
+   "t": "經濟日報｜美股收盤／四大指數收黑 道瓊抹去今年漲幅",
+   "u": "https://money.udn.com/money/story/123398/9942604"
+  },
+  {
+   "t": "NOWnews｜美股道瓊重挫786點 輝達再創今年新低",
+   "u": "https://www.nownews.com/news/6901117"
+  },
+  {
+   "t": "Vista Partners｜Stock Market Today, December 15, 2026",
+   "u": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
+  },
+  {
+   "t": "中央社｜新台幣貶7.8分 收33.118元",
+   "u": "https://www.cna.com.tw/news/afe/202612150201.aspx"
+  },
+  {
+   "t": "FX Broker Trust｜Market Preview Dec 14-18",
+   "u": "https://www.fxbrokertrust.com/insights/market-preview-dec-1418-us-retail-sales-and-three-central-bank-decisions"
+  },
+  {
+   "t": "LiteFinance｜Weekly economic calendar 14.12–20.12.2026",
+   "u": "https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-14122026-20122026/"
+  }
+ ]
+}
