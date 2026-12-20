@@ -1,0 +1,114 @@
+{
+ "agent": "brown",
+ "date": "2026-12-21",
+ "time": "07:32",
+ "summary": "美股上週五四巫日三大指數連三紅、道瓊大漲600點，但美光財測不如高預期重挫逾6%，費半僅漲0.14%、台積電ADR反跌0.56%；本週聖誕假期量縮，焦點在台灣時間23日晚間的美國11月PCE與第3季GDP終值。",
+ "cols": [
+  "國際指標",
+  "收盤",
+  "漲跌"
+ ],
+ "kpis": [
+  {
+   "label": "道瓊",
+   "value": "49,574.63",
+   "chg": "+600.84（+1.23%）",
+   "dir": "up"
+  },
+  {
+   "label": "S&P 500",
+   "value": "7,301.33",
+   "chg": "+104.73（+1.46%）",
+   "dir": "up"
+  },
+  {
+   "label": "那斯達克",
+   "value": "24,888.18",
+   "chg": "+468（+1.92%）",
+   "dir": "up"
+  },
+  {
+   "label": "費城半導體指數",
+   "value": "10,194.41",
+   "chg": "+14.38（+0.14%）",
+   "dir": "up"
+  },
+  {
+   "label": "台積電 ADR",
+   "value": "355.06",
+   "chg": "-2.01（-0.56%）",
+   "dir": "down"
+  },
+  {
+   "label": "美國10年期公債殖利率",
+   "value": "4.98%",
+   "chg": "—",
+   "dir": "flat"
+  },
+  {
+   "label": "新台幣（12/18收盤）",
+   "value": "33.105",
+   "chg": "升1.5分",
+   "dir": "up"
+  },
+  {
+   "label": "黃金（期貨）",
+   "value": "3,714.30",
+   "chg": "-1.7%",
+   "dir": "down"
+  },
+  {
+   "label": "WTI原油（1月期）",
+   "value": "81.5",
+   "chg": "-0.2%",
+   "dir": "down"
+  }
+ ],
+ "days": {
+  "prev": [
+   "12/18美股三大指數連3日上漲，S&P 500十一大類股全收紅，週線那指+5.5%、S&P +3.3%",
+   "美光季報優於預期但本季財測未達市場高期待，股價跌6.22%，記憶體股走弱",
+   "輝達前一日飆近12%後再漲2.50%；費半前兩日累漲約15%，為2002年11月以來最大兩日漲幅",
+   "密大12月消費者信心終值56.4，高於預期55.7；VIX跌14.67%至17.39",
+   "克里夫蘭Fed哈瑪克稱明年可能需要再升息，金價期貨跌1.7%；中東油輪遇襲撐油價週漲4.5%"
+  ],
+  "today": [
+   "美股開盤前：那斯達克100年度成分股調整與S&P 500季度調整生效，Anthropic納入那指100、CoreWeave剔除",
+   "21:30 美國11月芝加哥Fed全國活動指數",
+   "本週：中國人行LPR，市場預期1年期3%、5年期3.5%維持不變",
+   "本週：日本央行公布10月會議紀要、澳洲央行公布12月會議紀要"
+  ],
+  "next": [
+   "22:30 Paychex財報電話會議（美股盤前發布財報）",
+   "23:00 美國12月經濟諮商會消費者信心、里奇蒙Fed製造業指數",
+   "美股盤後：KB Home財報",
+   "預告：12/23 21:30 美國第3季GDP終值（預期年增4.3%）、11月PCE物價；12/24美股提前收盤、12/25休市"
+  ]
+ },
+ "sources": [
+  {
+   "t": "自由財經｜美股收盤》道瓊漲逾600點連三紅！台積電ADR反跌",
+   "u": "https://ec.ltn.com.tw/article/breakingnews/5677464"
+  },
+  {
+   "t": "中央社｜股匯雙揚 新台幣小升1.5分仍難逃週線連3黑",
+   "u": "https://www.cna.com.tw/news/afe/202612180253.aspx"
+  },
+  {
+   "t": "The Star（新華社）｜U.S. stocks close higher, extending rebound for 3rd session",
+   "u": "https://www.thestar.com.my/news/world/2026/12/19/us-stocks-close-higher-extending-rebound-for-3rd-session"
+  },
+  {
+   "t": "Finviz｜Dow adds 600 points as stocks secure weekly wins",
+   "u": "https://finviz.com/news/435352/dow-adds-600-points-as-stocks-secure-weekly-wins"
+  },
+  {
+   "t": "Advisor Perspectives｜Treasury Yields Snapshot: December 18, 2026",
+   "u": "https://www.advisorperspectives.com/dshort/updates/2026/12/18/treasury-yields-snapshot-december-18-2026"
+  },
+  {
+   "t": "HK MoneyClub｜The Week Ahead: Final US Q3 GDP and November PCE",
+   "u": "https://www.hkmoneyclub.com/en/2026/12/20/the-week-ahead-final-us-q3-gdp-and-november-pce-due-on-same-day-nasdaq-100-index-rebalancing-us-stocks-early-close-for-christmas-week/"
+  }
+ ]
+}
