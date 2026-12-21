@@ -1,0 +1,108 @@
+{
+ "agent": "brown",
+ "date": "2026-12-22",
+ "time": "07:37",
+ "summary": "美股12/21連四紅、S&P 500收7,349點，但美國眾院通過新一輪晶片出口管制法案、送交川普簽署，費半逆勢跌0.68%，台積電ADR仍漲0.84%；美10年債殖利率站上5.01%，晶片管制後續與明晚PCE、GDP為今日國際焦點。",
+ "cols": [
+  "國際指標",
+  "收盤",
+  "漲跌"
+ ],
+ "kpis": [
+  {
+   "label": "道瓊",
+   "value": "49,799.83",
+   "chg": "+225.20（+0.45%）",
+   "dir": "up"
+  },
+  {
+   "label": "S&P 500",
+   "value": "7,349.16",
+   "chg": "+47.83（+0.66%）",
+   "dir": "up"
+  },
+  {
+   "label": "那斯達克",
+   "value": "25,017.28",
+   "chg": "+129.10（+0.52%）",
+   "dir": "up"
+  },
+  {
+   "label": "費城半導體指數",
+   "value": "10,125.62",
+   "chg": "-68.80（-0.68%）",
+   "dir": "down"
+  },
+  {
+   "label": "台積電 ADR",
+   "value": "358.04",
+   "chg": "+0.84%",
+   "dir": "up"
+  },
+  {
+   "label": "美國10年期公債殖利率",
+   "value": "5.01%",
+   "chg": "+0.03個百分點",
+   "dir": "up"
+  },
+  {
+   "label": "新台幣（12/21收盤）",
+   "value": "33.032",
+   "chg": "升7.3分",
+   "dir": "up"
+  },
+  {
+   "label": "黃金",
+   "value": "3,634.60",
+   "chg": "-43.30（-1.18%）",
+   "dir": "down"
+  }
+ ],
+ "days": {
+  "prev": [
+   "12/21美股三大指數連4日收紅，Alphabet漲2.72%領漲，蘋果、微軟、亞馬遜、Meta同步收高",
+   "美參院12/20、眾院12/21相繼全票通過新一輪晶片出口管制法案，待川普簽署；中方批評濫用出口管制",
+   "費半跌0.68%：AMD -1.54%、高通 -2.19%、美光 -0.79%，博通 +2.42%、輝達 +0.16%",
+   "Anthropic首日納入那指100，股價跌4.24%收148.50美元；VIX降至17.00",
+   "12/21新台幣連2升收33.032，外資買超台股472億元，加權指數大漲1,083點收39,520點"
+  ],
+  "today": [
+   "15:00 英國第3季GDP終值（預期季增0.7%）；今日澳洲央行公布12月會議紀要（利率維持4.85%）",
+   "美股盤前：Paychex公布季報",
+   "23:00 美國12月經濟諮商會消費者信心、里奇蒙Fed製造業指數",
+   "12/23 02:00 美國20年期公債標售160億美元；12/23清晨（美股盤後）KB Home財報，預期EPS 1.21美元"
+  ],
+  "next": [
+   "12/23 21:30 美國11月PCE（預期月增0%）、核心PCE（預期月增0.2%）、個人所得與支出（各預期+0.3%）",
+   "12/23 21:30 美國第3季GDP第三次估值（預期年化4.3%）、11月耐久財訂單（預期-0.5%）",
+   "12/23 23:00 美國11月新屋銷售（預期月減近6%）",
+   "預告：12/24美股提前於台灣時間12/25 02:00收盤，12/25聖誕節美、英、歐股休市"
+  ]
+ },
+ "sources": [
+  {
+   "t": "自由財經｜美股多收紅！投資人對AI信心回溫 台積電ADR漲0.84％",
+   "u": "https://ec.ltn.com.tw/article/breakingnews/5679858"
+  },
+  {
+   "t": "民視新聞｜聖誕行情開跑！晶片管制通過費半獨黑",
+   "u": "https://ftvnews.com.tw/news/detail/2026C22W0065"
+  },
+  {
+   "t": "Vista Partners｜Wall Street opens Christmas week higher, 10-year yield holds above 5%",
+   "u": "https://vistapglobal.com/wall-street-opens-christmas-week-higher-as-tech-rebound-extends-and-the-10-year-yield-holds-above-5-ant-apo-asts-eprx-googl-hack-modd-nvda-ser-spcx/"
+  },
+  {
+   "t": "中央社｜熱錢回流股匯雙漲 新台幣連2升收33.032元",
+   "u": "https://www.cna.com.tw/news/afe/202612210227.aspx"
+  },
+  {
+   "t": "Trading Economics｜Week Ahead - Dec 21st",
+   "u": "https://tradingeconomics.com/articles/12182026183700.htm"
+  },
+  {
+   "t": "Vanderbilt Report｜The Week Ahead: Dec. 21–27, 2026",
+   "u": "https://vanderbiltreport.com/week-ahead-december-21-27-2026/"
+  }
+ ]
+}
