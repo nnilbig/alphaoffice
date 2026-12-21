@@ -1,0 +1,50 @@
+{
+ "agent": "white",
+ "date": "2026-12-21",
+ "time": "08:21",
+ "summary": "美股上週五三大指數連三紅、台指期夜盤大漲842點收39,571點，高於12/18現貨收盤逾千點；但美光財測不如預期，記憶體與PCB材料族群前一日重挫，外資台指期淨空單仍逾10萬口，本週聖誕假期量縮，焦點在23日晚間美國PCE與GDP終值。",
+ "obs": [
+  {
+   "text": "夜盤收39,571點、較現貨高逾1,100點，留意12/18高點39,409點與低點38,131點",
+   "from": "Mikan・盤勢"
+  },
+  {
+   "text": "外資現貨買超207.71億元，但台指期淨空單增至104,631口，期現貨方向分歧",
+   "from": "Mikan・盤勢"
+  },
+  {
+   "text": "美光財測未達高預期跌6.22%，記憶體（華邦電跌停、南亞科-8.98%）與PCB材料後續走勢",
+   "from": "Nori・產業"
+  },
+  {
+   "text": "研華11月營收年增約97.5%漲停，工業電腦／機器人族群延續性；研華12/22開2027展望會",
+   "from": "Nori・產業"
+  },
+  {
+   "text": "台灣時間12/23 21:30美國第3季GDP終值與11月PCE；12/24美股提前收盤、12/25休市",
+   "from": "Hojicha・國際"
+  }
+ ],
+ "sources": [
+  {
+   "t": "三立新聞網｜【盤前】美股連3紅 台指夜盤飆842點 台股今拚續攻",
+   "u": "https://www.setn.com/news/1958996"
+  },
+  {
+   "t": "自由財經｜美股收盤》道瓊漲逾600點連三紅！台積電ADR反跌",
+   "u": "https://ec.ltn.com.tw/article/breakingnews/5677464"
+  },
+  {
+   "t": "口袋證券｜12/18台股收盤 記憶體與PCB材料重挫",
+   "u": "https://www.pocket.tw/school/articles/article-mxsnqvlx/"
+  },
+  {
+   "t": "中時新聞網｜外資反手回補207億元、本周轉買",
+   "u": "https://www.chinatimes.com/realtimenews/20261218003287-260410"
+  },
+  {
+   "t": "HK MoneyClub｜The Week Ahead: Final US Q3 GDP and November PCE",
+   "u": "https://www.hkmoneyclub.com/en/2026/12/20/the-week-ahead-final-us-q3-gdp-and-november-pce-due-on-same-day-nasdaq-100-index-rebalancing-us-stocks-early-close-for-christmas-week/"
+  }
+ ]
+}
