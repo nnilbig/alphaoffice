@@ -1,0 +1,50 @@
+{
+ "agent": "white",
+ "date": "2026-12-22",
+ "time": "08:21",
+ "summary": "台股12/21大漲1,083點收39,520點、外資現貨買超472億元，但隔夜晶片出口管制法案進展（Hojicha指已獲國會通過待簽署，Mikan提醒各媒體說法不一）讓費半逆勢收黑，外資期貨空單也同步增加，今日盤前多空訊號交錯。",
+ "obs": [
+  {
+   "text": "美國眾院通過新一輪晶片出口管制法案、送交川普簽署，費半逆勢跌0.68%，台積電ADR仍漲0.84%",
+   "from": "Hojicha・國際"
+  },
+  {
+   "text": "外資現貨買超472.15億元，台指期淨空單卻增2,857口至107,488口，期現貨方向分歧",
+   "from": "Mikan・盤勢"
+  },
+  {
+   "text": "夜盤振幅560點、收39,880點，高於現貨收盤約359點；12/21成交7,249.96億元較前日縮量",
+   "from": "Mikan・盤勢"
+  },
+  {
+   "text": "下午公布11月外銷訂單；2395 研華15:10法說會，資安股受微軟提前後量子加密時程帶動能否延續",
+   "from": "Nori・產業"
+  },
+  {
+   "text": "美10年債殖利率站上5.01%，12/23晚間21:30將公布11月PCE與第3季GDP第三次估值",
+   "from": "Hojicha・國際"
+  }
+ ],
+ "sources": [
+  {
+   "t": "民視新聞｜聖誕行情開跑！晶片管制通過費半獨黑",
+   "u": "https://ftvnews.com.tw/news/detail/2026C22W0065"
+  },
+  {
+   "t": "金秘書財經整理｜12/21台股漲1,083點站回月線，外資買472億卻加空2,857口",
+   "u": "https://vocus.cc/article/6b28dad0fd897800011fc690"
+  },
+  {
+   "t": "三立新聞｜【盤前】晶片管制法案通過費半收黑！台指夜盤跌12點",
+   "u": "https://www.setn.com/news/1959513"
+  },
+  {
+   "t": "經濟日報｜台股收盤漲1,083點站回月線",
+   "u": "https://udn.com/news/story/7251/9953143"
+  },
+  {
+   "t": "Vista Partners｜Wall Street opens Christmas week higher, 10-year yield holds above 5%",
+   "u": "https://vistapglobal.com/wall-street-opens-christmas-week-higher-as-tech-rebound-extends-and-the-10-year-yield-holds-above-5-ant-apo-asts-eprx-googl-hack-modd-nvda-ser-spcx/"
+  }
+ ]
+}
